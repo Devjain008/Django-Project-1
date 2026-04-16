@@ -1,0 +1,82 @@
+{% extends 'base.html' %}
+
+{% block title %} Pricing {% endblock title %}
+
+{% block body %}
+
+<!-- Hero -->
+<div class="container-fluid bg-dark text-white text-center py-5">
+    <h1 class="fw-bold">💰 Our Pricing</h1>
+    <p class="lead">Choose a plan that suits your cravings 🍨</p>
+</div>
+
+<!-- Pricing Cards -->
+<div class="container my-5">
+    <div class="row g-4 text-center">
+
+        <!-- Basic Plan -->
+        <div class="col-md-4">
+            <div class="card shadow-lg h-100 p-4">
+                <h3 class="fw-bold">Basic</h3>
+                <h2 class="my-3">₹99</h2>
+                <p class="text-muted">per order</p>
+
+                <ul class="list-unstyled my-4">
+                    <li>✔ 1 Ice Cream</li>
+                    <li>✔ Standard Delivery</li>
+                    <li>❌ Custom Flavor</li>
+                </ul>
+
+                <a href="/order" class="btn btn-outline-warning w-100">Choose Plan</a>
+            </div>
+        </div>
+
+        <!-- Premium Plan (Highlighted) -->
+        <div class="col-md-4">
+            <div class="card shadow-lg h-100 p-4 border-warning position-relative">
+
+                <span class="badge bg-warning text-dark position-absolute top-0 start-50 translate-middle">
+                    Most Popular
+                </span>
+
+                <h3 class="fw-bold">Premium</h3>
+                <h2 class="my-3">₹199</h2>
+                <p class="text-muted">per order</p>
+
+                <ul class="list-unstyled my-4">
+                    <li>✔ 2 Ice Creams</li>
+                    <li>✔ Fast Delivery</li>
+                    <li>✔ Custom Flavor</li>
+                </ul>
+
+                <a href="/order" class="btn btn-warning w-100">Choose Plan</a>
+            </div>
+        </div>
+
+        <!-- Deluxe Plan -->
+        <div class="col-md-4">
+            <div class="card shadow-lg h-100 p-4">
+                <h3 class="fw-bold">Deluxe</h3>
+                <h2 class="my-3">₹299</h2>
+                <p class="text-muted">per order</p>
+
+                <ul class="list-unstyled my-4">
+                    <li>✔ 3 Ice Creams</li>
+                    <li>✔ Priority Delivery</li>
+                    <li>✔ All Custom Options</li>
+                </ul>
+
+                <a href="/order" class="btn btn-outline-warning w-100">Choose Plan</a>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<!-- Call to Action -->
+<div class="container-fluid bg-warning text-center py-5">
+    <h2 class="fw-bold">🍦 Sweet deals waiting for you!</h2>
+    <a href="/order" class="btn btn-dark btn-lg mt-3">Order Now</a>
+</div>
+
+{% endblock body %}

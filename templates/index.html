@@ -1,0 +1,95 @@
+{% extends 'base.html' %}
+
+{% block title %} Home {% endblock title %}
+
+{% block body %}
+
+<!-- Hero Section -->
+<div class="container-fluid bg-dark text-white text-center py-5">
+    <h1 class="fw-bold display-4">🍦 Welcome to Harry IceCream</h1>
+    <p class="lead">Delicious ice creams made with love & fresh ingredients</p>
+    <a href="/services" class="btn btn-warning btn-lg mt-3">Explore Now 🍨</a>
+</div>
+
+<!-- Featured Products -->
+<div class="container my-5">
+    <h2 class="text-center fw-bold mb-5">🍧 Our Best Flavors</h2>
+
+    <div class="row g-4">
+
+        <div class="col-md-4">
+            <div class="card shadow-lg h-100">
+                <img src="https://images.unsplash.com/photo-1580910051074-3eb694886505"
+                     class="card-img-top" alt="">
+                <div class="card-body text-center">
+                    <h5 class="card-title">Chocolate Delight</h5>
+                    <p class="card-text">Rich and creamy chocolate ice cream.</p>
+                    <a href="#" class="btn btn-warning">Order Now</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card shadow-lg h-100">
+                <img src="https://images.unsplash.com/photo-1497032205916-ac775f0649ae"
+                     class="card-img-top" alt="">
+                <div class="card-body text-center">
+                    <h5 class="card-title">Strawberry Magic</h5>
+                    <p class="card-text">Fresh strawberry flavor with sweetness.</p>
+                    <a href="#" class="btn btn-warning">Order Now</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card shadow-lg h-100">
+                <img src="https://images.unsplash.com/photo-1505253213348-cd54c4a6d5b3"
+                     class="card-img-top" alt="">
+                <div class="card-body text-center">
+                    <h5 class="card-title">Vanilla Classic</h5>
+                    <p class="card-text">Smooth and timeless vanilla taste.</p>
+                    <a href="#" class="btn btn-warning">Order Now</a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<!-- Why Choose Us -->
+<div class="container my-5">
+    <h2 class="text-center fw-bold mb-5">✨ Why Choose Us</h2>
+
+    <div class="row text-center g-4">
+
+        <div class="col-md-4">
+            <div class="p-4 shadow rounded">
+                <h4>🍃 Fresh Ingredients</h4>
+                <p>We use natural and high-quality ingredients.</p>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="p-4 shadow rounded">
+                <h4>⚡ Fast Delivery</h4>
+                <p>Quick delivery at your doorstep.</p>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="p-4 shadow rounded">
+                <h4>❤️ Loved by Customers</h4>
+                <p>Thousands of happy customers.</p>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<!-- Call To Action -->
+<div class="container-fluid bg-warning text-center py-5">
+    <h2 class="fw-bold">Ready to enjoy your favorite ice cream? 🍨</h2>
+    <a href="/contact" class="btn btn-dark btn-lg mt-3">Contact Us</a>
+</div>
+
+{% endblock body %}
